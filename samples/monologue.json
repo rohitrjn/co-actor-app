@@ -1,0 +1,35 @@
+{
+  "brief": {"about": "An elder brother, a scooter, a wedding", "situation": "The night before his sister's wedding, on the terrace", "gender": "Man", "age": "early 30s", "speaking_to": "His younger sister", "mood": "Funny, then not", "language": "hinglish", "minutes": 2, "look_up": false},
+  "result": {
+    "title": "Petrol",
+    "character": "Sameer, 32, runs his father's hardware shop",
+    "speaking_to": "Pihu, his younger sister, who gets married tomorrow",
+    "just_before": "Pihu ne terrace pe aake poocha hai ki usne scooter kyun bech diya. Neeche dholak chal rahi hai.",
+    "wants": "Pihu neeche chali jaaye, bina ye samjhe ki scooter kahan gaya.",
+    "paragraphs": [
+      {"kind": "speech", "text": "Arre bech diya matlab bech diya. Scooter tha, kidney nahi thi. Tu neeche ja, mehndi kharab ho jaayegi."},
+      {"kind": "action", "text": "She doesn't go. He starts coiling a string of fairy lights that is already coiled."},
+      {"kind": "speech", "text": "Dekh, uska time ho gaya tha. Kick maaro toh poora mohalla uthta tha, bas wahi nahi uthta tha. Mishra ji ka ladka le gaya. Khush tha. Maine bola bhai, second gear mein pyaar se daalna, warna ye rooth jaati hai. Bola, bhaiya, 'jaati hai'? Ladki hai kya? Maine bola tu paise de."},
+      {"kind": "speech", "text": "Kitne mein? Kyun, tujhe commission chahiye?"},
+      {"kind": "speech", "text": "Pihu, tujhe yaad hai tu peeche ulta baithti thi? School jaate time. Peeth se peeth laga ke. Main bolta tha seedhi baith, gir jaayegi. Tu bolti thi, main dekh rahi hoon koi peeche toh nahi aa raha. Aath saal ki thi. Main solah ka. Mujhe lagta tha main tujhe chhodne ja raha hoon. Tu samajhti thi tu mujhe bacha rahi hai."},
+      {"kind": "action", "text": "A cheer from downstairs. He waits for it to finish."},
+      {"kind": "speech", "text": "Nahi, haar ka usse koi lena dena nahi hai. Kisne bola? Mummy ne? Mummy ko toh ye bhi lagta hai ki main gym jaata hoon."},
+      {"kind": "speech", "text": "Achha sun. Sun na. Haar ka hook thoda tight hai. Sunar ko bola tha maine, do baar. Zor se mat kheenchna. Pehle halka sa andar daba, phir khulega. Kal sab log honge, koi aur lagayega, usko bata dena."},
+      {"kind": "speech", "text": "Aise mat dekh. Paidal achha hai. Doctor bhi bolte hain. Dukaan door hi kitni hai, chaalees minute."},
+      {"kind": "speech", "text": "Bas ek baat hai. Kal jab gaadi mein baithegi na, toh seedhi baithna. Aage dekhna. Peeche main dekh lunga."},
+      {"kind": "action", "text": "He holds out the lights to her, then remembers her hands are wet with mehndi, and keeps them."},
+      {"kind": "speech", "text": "Ja ab. Teri mehndi sookh rahi hai, aur mujhe ye suljhaana hai."}
+    ],
+    "notes": [
+      {"at": 1, "quote": "Scooter tha, kidney nahi thi.", "kind": "unsaid", "comment": "Joke taala hai, darwaza nahi. Usne answer nahi diya, aur use pata hai ki Pihu ne notice kiya."},
+      {"at": 2, "quote": "already coiled", "kind": "body", "comment": "Haathon ko kaam do jiski zaroorat nahi hai. Kab rukte ho, wahi tumhara asli reaction hai."},
+      {"at": 4, "quote": "Kyun, tujhe commission chahiye?", "kind": "turn", "comment": "Pehli baar wo sach ke paas aayi hai. Yahan se tum mazaak se yaad ki taraf bhaagte ho."},
+      {"at": 5, "quote": "Tu samajhti thi tu mujhe bacha rahi hai.", "kind": "unsaid", "comment": "Ye plan karke mat bolo. Bolte bolte pata chalna chahiye ki baat kahan pahunch gayi."},
+      {"at": 7, "quote": "Nahi, haar ka usse koi lena dena nahi hai.", "kind": "turn", "comment": "Pihu ne haar ka naam liya, humne nahi suna. Us khamoshi ko poora waqt do."},
+      {"at": 8, "quote": "Haar ka hook thoda tight hai.", "kind": "word", "comment": "Jhooth abhi bola, sach do line baad nikal gaya. Usse khud pata nahi chala. Tum bhi mat batao."},
+      {"at": 9, "quote": "chaalees minute", "kind": "body", "comment": "Number halke se niklega. Pair pehle se thake hue hain, poore scene mein."},
+      {"at": 10, "quote": "Peeche main dekh lunga.", "kind": "unsaid", "comment": "Bachpan wali line palat gayi hai. Ise bhaari mat karo, wo khud bhaari hai."}
+    ],
+    "changes": ""
+  }
+}

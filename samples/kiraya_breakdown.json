@@ -1,0 +1,212 @@
+{
+  "role": "VIKRAM",
+  "one_liner": "A tenant comes to pay part of his rent and leave quietly, and his landlady will talk about anything except the money because she doesn't want him to go.",
+  "story": "Vikram owes three months' rent. He has an envelope, a train in the morning, and a plan to be in and out in two minutes. Sudha gives him tea, corrects his plan one small question at a time, and pushes the money back.\n\nUnderneath, two people are trying not to ask each other for something. Arvind is spoken of only in the past, which suggests he has died, and Vikram lives in \"uske kamre\", his room. For three months the sound of Vikram coming home has been the thing that let Sudha sleep. The rent was never the debt that mattered to her.",
+  "circumstances": {
+    "where_and_when": "Sudha's kitchen in an old Dadar flat, evening, raining. The tea is ready before he arrives and a pressure cooker is on the stove.",
+    "moment_before": "He has come in from the rain after an audition that went nowhere, with his bag already packed. He has probably practised one sentence about the money all the way up the stairs.",
+    "stakes": "If he fails to leave cleanly, he has to admit he wants to stay, and that he is living on someone's kindness. If he succeeds, he loses the only home he has in this city.",
+    "world": "A 29-year-old actor in Mumbai, going home with nothing to show. Three months of unpaid rent is shame as much as debt, and \"Aunty\" makes it worse, because you can't settle accounts with family."
+  },
+  "characters": [
+    {
+      "name": "Vikram",
+      "who": "29, an actor who has stopped expecting the call. Polite, quick to laugh, trained by now to make his failures small and light for other people.",
+      "wants": "To make Sudha take the envelope and let him go without a scene.",
+      "hiding": "That he is giving up on acting, not just going home. He says \"train\" and \"ghar\" and leaves her to work out the rest.",
+      "wants_underneath": "For someone to tell him to stay, so that he doesn't have to decide it himself.",
+      "obstacle": "She won't discuss the money. Every time he opens the subject she closes it with tea.",
+      "contradiction": "He came to say goodbye, and he keeps giving her chances to stop him."
+    },
+    {
+      "name": "Sudha",
+      "who": "58, lives alone in the flat she shared with Arvind. Dry, watchful, generous in a way she disguises as scolding.",
+      "wants": "To make him put the bag down.",
+      "hiding": "That she needs him there. She admits it once, as a fact about the gate, and moves on.",
+      "wants_underneath": "To not lose the sound of someone coming home a second time.",
+      "obstacle": "She can't ask him to stay without telling him why.",
+      "contradiction": "She knows he is not Arvind, and she has put less sugar in his tea."
+    }
+  ],
+  "dynamic": "On paper she has the power: her flat, his debt. In the room it's less simple, because he can leave and she can't make him stay. The engine is that he keeps trying to finish and she keeps refusing to let anything be finished. Neither of them says the true thing until \"Raat ko gate khulne ki awaaz\", and even then she says it as if she were reading a meter.",
+  "beats": [
+    {
+      "title": "Two minutes only",
+      "at": 2,
+      "opening_words": "Andar aa. Darwaze pe khade rehne ka kiraya alag hai.",
+      "what_happens": "She jokes about rent before he can bring it up. He laughs and stays in the doorway. She gets him to sit, but not to let go of the bag.",
+      "playing": "Charm her so you can escape. The laugh is a way of staying outside.",
+      "unsaid": "She has already said the word \"kiraya\". Both of them heard it.",
+      "power": "Sudha. She has made him sit within three lines.",
+      "body": "The doorway is safety. Find what it costs to step off it in wet clothes, into someone's clean kitchen."
+    },
+    {
+      "title": "The wrong sugar",
+      "at": 14,
+      "opening_words": "Aunty, woh teen mahine ka...",
+      "what_happens": "He begins his prepared sentence and she cuts it with sugar. He corrects her: Arvind liked it that way. The room goes quiet and the cooker whistles.",
+      "playing": "Correct her gently, then realise what you have just touched.",
+      "unsaid": "She has been making another man's tea for him.",
+      "power": "It slips to Vikram for a moment, and he doesn't want it.",
+      "body": "The cooker is loud and nobody moves to it. Notice that you notice. Don't help."
+    },
+    {
+      "title": "Aise hi",
+      "at": 23,
+      "opening_words": "Audition tha aaj.",
+      "what_happens": "He offers news to fill the silence he made. She asks the one question that gets the truth out of him.",
+      "playing": "Distract her with good news, and get caught.",
+      "unsaid": "He has said \"call karenge\" many times in this kitchen.",
+      "power": "Sudha. She reads him without raising her voice.",
+      "body": "The bag is still on the lap. It's the only thing between you and her."
+    },
+    {
+      "title": "Whose home",
+      "at": 29,
+      "opening_words": "Toh kal ka kya plan hai?",
+      "what_happens": "He tells her about the train. She asks \"Kiska ghar?\" and he answers with the envelope instead of words.",
+      "playing": "Close the matter. Pay her so you don't have to answer her.",
+      "unsaid": "\"Kiska ghar?\" is the closest she comes to asking him to stay.",
+      "power": "He tries to take it by putting money on the table. It doesn't work.",
+      "body": "Taking out the envelope means opening the bag in front of her. She can see it's packed."
+    },
+    {
+      "title": "Counting",
+      "at": 39,
+      "opening_words": "Uske kamre ki chaabi bhi isi mein hai?",
+      "what_happens": "She asks for the key, not the money. Then she tells him what she has really been counting for three months.",
+      "playing": "Take it in. Stop defending. This is the first thing she says that you didn't prepare for.",
+      "unsaid": "She slept because he came home.",
+      "power": "Nobody has it. This is the most exposed either of them gets.",
+      "body": "Stay still through her speech and let it land late. Nothing in the text asks you to react."
+    },
+    {
+      "title": "Two cups",
+      "at": 46,
+      "opening_words": "Aunty, do cup pehle se rakhe the.",
+      "what_happens": "He asks who the second cup was for. She doesn't answer. She returns the money and orders him to drink. He puts the bag on the floor.",
+      "playing": "Ask her for the truth. For once, don't make it light.",
+      "unsaid": "\"Meri ya unki?\" also means: do you want me here, or him?",
+      "power": "Shared. She gives back the money, he gives up the bag.",
+      "body": "The bag going down is your last line. Let it be a decision, not a gesture."
+    }
+  ],
+  "arc": [
+    "Cheerful and half out the door",
+    "Caught by the sugar",
+    "Performing good news",
+    "Stripped of it",
+    "Hiding behind the envelope",
+    "Hearing her for the first time",
+    "Asking a real question",
+    "Staying, without saying so"
+  ],
+  "easy_to_miss": [
+    {
+      "at": 2,
+      "quote": "Two cups are already on the table.",
+      "why_it_matters": "It's in the first stage direction and only pays off near the end. She was expecting him, or she still lays a place for Arvind.",
+      "use_it": "See the cups when you come in. Don't show us you've seen them. Then \"do cup pehle se rakhe the\" has been waiting in you for the whole scene."
+    },
+    {
+      "at": 10,
+      "quote": "The bag goes on his lap.",
+      "why_it_matters": "People put bags on the floor. This one has a train to catch, and it's a shield. The scene is over when it moves.",
+      "use_it": "Give it real weight. Let your hands forget it once, around \"Aise hi\", then remember it."
+    },
+    {
+      "at": 18,
+      "quote": "Kam Arvind uncle ko pasand thi.",
+      "why_it_matters": "\"Thi\", not \"hai\". It's the first time the past tense enters the room, and Vikram is the one who brings it.",
+      "use_it": "Say it as a simple correction. Discover the damage only after it's out."
+    },
+    {
+      "at": 19,
+      "quote": "The pressure cooker whistles. She doesn't get up.",
+      "why_it_matters": "She does everything by habit, so not getting up is the loudest thing she does. It happens again after he gives up the key.",
+      "use_it": "Both times, look at the stove and then at her. The second time you know why she isn't moving."
+    },
+    {
+      "at": 39,
+      "quote": "Uske kamre ki chaabi bhi isi mein hai?",
+      "why_it_matters": "\"Uske\", not \"tere\". After three months it's still Arvind's room. She may be telling you off, or telling herself.",
+      "use_it": "Decide whether Vikram hears it as an insult or as grief. Your \"Haan\" depends on it."
+    },
+    {
+      "at": 51,
+      "quote": "with one finger",
+      "why_it_matters": "She won't pick the envelope up. Holding it would mean accepting that he's leaving.",
+      "use_it": "Watch the finger, not her face. You look at the envelope in the last line, so let this be where that look begins."
+    }
+  ],
+  "do": [
+    {
+      "what": "Arrive with your sentence ready.",
+      "why": "\"Aunty, woh teen mahine ka...\" only hurts if you had a whole speech behind it and she has taken it from you."
+    },
+    {
+      "what": "Try to leave in every beat until the last one.",
+      "why": "If you've already decided to stay, Sudha has nothing to play against."
+    },
+    {
+      "what": "Let \"Aise hi\" be small and quick.",
+      "why": "It's the most honest thing he says in the first half. He'd rather it went unnoticed."
+    },
+    {
+      "what": "Actually listen for the cooker.",
+      "why": "It breaks the silence twice. If you're waiting for your cue, the audience will see it."
+    }
+  ],
+  "dont": [
+    {
+      "what": "Don't play the sad actor.",
+      "why": "Vikram works hard to seem fine. The audience should be ahead of him, not behind him."
+    },
+    {
+      "what": "Don't put weight on \"Ghar\".",
+      "why": "He throws it away. Sudha's \"Kiska ghar?\" picks it up. If you've already underlined it, her line dies."
+    },
+    {
+      "what": "Don't slam or slide the envelope.",
+      "why": "It's an apology, not a payment made in anger. He's ashamed that it's short."
+    },
+    {
+      "what": "Don't soften the ending with a smile.",
+      "why": "The text gives you a look and an action. A smile tells us it's all solved, and it isn't."
+    }
+  ],
+  "dont_forget": [
+    "You are wet. Your clothes, your hair, your shoes on her floor.",
+    "The bag stays on your lap until the very last action.",
+    "The envelope is short, and you know by how much.",
+    "The room key is in the envelope too.",
+    "You say \"Aunty\" three times, each time just before something hard to say.",
+    "The tea is in front of you for most of the scene. Decide when you first touch it, if you ever do."
+  ],
+  "work_on": [
+    {
+      "focus": "The interrupted sentence",
+      "how": "Write the full speech about the rent that Vikram prepared on the stairs, about six lines. Learn it. Then play the scene and try to get through all of it."
+    },
+    {
+      "focus": "The bag",
+      "how": "Run the scene without words, using only the doorway, chair, bag, envelope and cup. A friend watching should be able to say when each beat changes."
+    },
+    {
+      "focus": "Listening through the long speech",
+      "how": "Ask your partner to change one detail in \"Teen mahine se main gin rahi thi\" each time. Don't plan where it lands. Notice which word reaches you today."
+    },
+    {
+      "focus": "Hiding failure",
+      "how": "Tell a friend about a real rejection as if it were a funny story. Remember what your face did. That's your audition news."
+    }
+  ],
+  "questions": [
+    "How long has Arvind been gone, and did Vikram know him?",
+    "Did Vikram hear her awake at night, or is the gate news to him?",
+    "Is there really a ticket for the morning train?",
+    "Who told him to come home, or has nobody asked him to?",
+    "Does he drink the tea after the scene ends?"
+  ],
+  "inner_voice": "Two minutes. I'll say it standing up. If I sit, she'll ask about food, and if I eat I won't be able to say it.\n\nIt's not the full amount. I counted it again on the train as if it would grow. I'll send the rest from home. I will. Papa has a man who needs someone at the shop, and I've said I'll think about it, which means yes.\n\nToday they gave me one line to read. One. The boy after me got two. I said thank you to the guard on the way out, I don't know why.\n\nShe never asks for the rent. That's the worst part. If she shouted once I could shout back and go. Instead there's a light on in the kitchen every night when I come up, and I walk softly so she won't know how late it is.\n\nI've never told her I like more sugar. It seemed like a lot to ask, on top of the room.\n\nHe had a good room. The window catches the evening. I kept his books where they were. I'll leave the key in with the money so I don't have to hand it to her.\n\nTwo minutes. Laugh when she opens the door."
+}

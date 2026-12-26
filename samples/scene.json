@@ -1,0 +1,46 @@
+{
+  "brief": {"about": "Passport photo, a mother who keeps finding reasons for one more", "situation": "", "people": [{"who": "A son leaving for a job in Dubai", "gender": "Man"}, {"who": "His mother", "gender": "Woman"}, {"who": "The photographer", "gender": "Man"}], "mood": "Light, with an ache under it", "language": "hinglish", "minutes": 1, "look_up": false, "takes": 1},
+  "result": {
+    "title": "Passport Size",
+    "version": "Koi Dubai ki baat nahi karta. Poori ladaai ek collar aur ek kanghi pe hoti hai.",
+    "heading": "INT. PHOTO STUDIO - EVENING",
+    "situation": "Irfan ko aaj shaam chhe baje se pehle travel agent ko passport photo deni hai. Ammi saath aayi hain, aur har photo mein koi kami nikaal rahi hain. Saamne agent ka shutter aadha gir chuka hai.",
+    "characters": [
+      {"name": "Irfan", "who": "24, Dubai mein naukri lagi hai", "wants": "Ammi khud keh dein ki photo theek hai."},
+      {"name": "Ammi", "who": "55, Irfan ki maa", "wants": "Aaj ka din nikal jaaye, aur ilzaam un par na aaye."},
+      {"name": "Gupta ji", "who": "60, studio ke maalik", "wants": "Kaam khatam ho, isse pehle ki unhe apna beta yaad aaye."}
+    ],
+    "paragraphs": [
+      {"kind": "action", "speaker": "", "text": "Irfan neele parde ke saamne stool pe baitha hai. Ammi uska collar theek kar rahi hain, jo pehle se theek hai."},
+      {"kind": "speech", "speaker": "Gupta ji", "text": "Hasna mana hai. Hasne wali photo wapas aa jaati hai."},
+      {"kind": "speech", "speaker": "Ammi", "text": "Hans kahan raha hai? Iska chehra hi aisa hai."},
+      {"kind": "speech", "speaker": "Irfan", "text": "Ammi. Collar theek hai."},
+      {"kind": "speech", "speaker": "Ammi", "text": "Bhai sahab, ismein gardan moti aa rahi hai. Dobara lijiye."},
+      {"kind": "speech", "speaker": "Gupta ji", "text": "Behenji, yeh chauthi baar hai."},
+      {"kind": "speech", "speaker": "Ammi", "text": "Toh paanchvi le lijiye. Paise toh de rahe hain na."},
+      {"kind": "action", "speaker": "", "text": "Flash. Ammi khidki se bahar dekhti hain. Saamne travel agent ka shutter aadha gira hua hai."},
+      {"kind": "speech", "speaker": "Irfan", "text": "Agent chhe baje band karta hai, Ammi."},
+      {"kind": "speech", "speaker": "Ammi", "text": "Achha? Mujhe kya pata. Kitne baje hain?"},
+      {"kind": "speech", "speaker": "Gupta ji", "text": "Paune chhe."},
+      {"kind": "speech", "speaker": "Ammi", "text": "Baal. Baal dekhiye iske. Kanghi hogi aapke paas?"},
+      {"kind": "action", "speaker": "", "text": "Gupta ji jeb se kanghi nikaalte hain. Ammi ko dekhte hain. Kanghi wapas jeb mein."},
+      {"kind": "speech", "speaker": "Gupta ji", "text": "Kanghi toh... kho gayi. Dhoondhni padegi. Das-pandrah minute."},
+      {"kind": "speech", "speaker": "Irfan", "text": "Uncle, aapki jeb mein hai."},
+      {"kind": "speech", "speaker": "Gupta ji", "text": "Mera beta Sharjah mein hai. Gyarah saal. Uski photo bhi maine hi li thi. Ek hi baar mein."},
+      {"kind": "action", "speaker": "", "text": "Irfan Ammi ka haath apne collar se hatata hai, aur pakde rehta hai."},
+      {"kind": "speech", "speaker": "Irfan", "text": "Lijiye, uncle. Paanchvi."},
+      {"kind": "speech", "speaker": "Ammi", "text": "Hasna mat."},
+      {"kind": "action", "speaker": "", "text": "Flash. Irfan hans deta hai."}
+    ],
+    "notes": [
+      {"at": 1, "quote": "jo pehle se theek hai", "kind": "body", "comment": "Ammi, haathon ko sach mein kaam do. Collar chhodna matlab use chhodna."},
+      {"at": 4, "quote": "Collar theek hai.", "kind": "unsaid", "comment": "Irfan, tum jaante ho wo kya kar rahi hain. Kitna jataana hai, yeh tay karo."},
+      {"at": 7, "quote": "Paise toh de rahe hain na.", "kind": "word", "comment": "Ammi rishte ki baat ko sauda bana deti hain. Yeh unki dhaal hai."},
+      {"at": 10, "quote": "Mujhe kya pata.", "kind": "unsaid", "comment": "Do line pehle khidki se shutter dekha hai. Jhooth ko chhupao mat, jaldi se nikal jao."},
+      {"at": 13, "quote": "Kanghi wapas jeb mein.", "kind": "turn", "comment": "Yahan Gupta ji paksh badalte hain. Koi shabd nahi, sirf ek nazar. Sab isi par tika hai."},
+      {"at": 16, "quote": "Ek hi baar mein.", "kind": "unsaid", "comment": "Gupta ji, yeh Irfan ko nahi, khud ko bata rahe ho. Daya mat maango."},
+      {"at": 18, "quote": "Paanchvi.", "kind": "turn", "comment": "Irfan ab ladta nahi, ek photo aur deta hai. Yahi uska alvida hai."}
+    ],
+    "changes": ""
+  }
+}

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Co-actor</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%230b5f6b'/><path d='M7 10h18v5h-6.5v11h-5V15H7z' fill='%23ffcf5c'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <a class="wordmark" href="#/">Co-actor</a>
+    <button type="button" class="quiet" id="phone-open" hidden>Use on your phone</button>
+    <nav class="nav" aria-label="Main">
+      <a href="#/" data-section="scripts">Scripts</a>
+      <a href="#/monologues" data-section="monologues">Monologues</a>
+      <a href="#/scenes" data-section="scenes">Scenes</a>
+    </nav>
+    <button id="connection" class="quiet" type="button" hidden>Connect to Claude</button>
+  </header>
+  <main id="main" tabindex="-1"></main>
+
+  <dialog id="connect" aria-labelledby="connect-title">
+    <h2 id="connect-title">Connect to Claude</h2>
+    <p>Breakdowns, monologues and scenes are written by Claude, using your own Claude plan. There is nothing extra to pay: they count towards your plan's normal limits.</p>
+    <ol>
+      <li>In Terminal on your Mac, bring Claude Code up to date:<code>~/.local/bin/claude update</code></li>
+      <li>Sign in with your normal Claude account. A browser tab opens for you to approve:<code>~/.local/bin/claude auth login</code></li>
+      <li>Come back here and check again.</li>
+    </ol>
+    <p id="connect-result" class="error" role="status"></p>
+    <div class="actions">
+      <button type="button" class="primary" id="connect-check">Check again</button>
+      <button type="button" class="quiet" data-close>Close</button>
+    </div>
+  </dialog>
+
+  <dialog id="phone" aria-labelledby="phone-title">
+    <h2 id="phone-title">Use on your phone</h2>
+    <p>Connect your phone to the same Wi-Fi as this Mac, then scan this with its camera.</p>
+    <p><img id="phone-qr" alt="QR code that opens Co-actor on your phone" width="260" height="260"></p>
+    <p class="hint">The code is private: anyone on your Wi-Fi who has it can open your scripts. Use this at home, not on public Wi-Fi. Keep the Mac on, with the Co-actor window open.</p>
+    <form method="dialog"><button class="primary">Done</button></form>
+  </dialog>
+
+  <dialog id="paste" aria-labelledby="paste-title">
+    <form method="dialog">
+      <h2 id="paste-title">Paste a script</h2>
+      <label for="paste-name">Title</label>
+      <input id="paste-name" type="text" maxlength="200" autocomplete="off">
+      <label for="paste-text">Script</label>
+      <textarea id="paste-text" rows="14" required></textarea>
+      <p id="paste-error" class="error" role="alert"></p>
+      <div class="actions">
+        <button type="submit" class="primary">Add script</button>
+        <button type="button" class="quiet" data-close>Cancel</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="remove" aria-labelledby="remove-title">
+    <h2 id="remove-title"></h2>
+    <p id="remove-detail"></p>
+    <p id="remove-error" class="error" role="alert"></p>
+    <div class="actions">
+      <button type="button" class="danger" id="remove-yes">Delete</button>
+      <button type="button" class="quiet" data-close>Cancel</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

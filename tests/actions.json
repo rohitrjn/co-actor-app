@@ -1,0 +1,30 @@
+{
+  "notes": [
+    {
+      "n": 1,
+      "verdict": "plays",
+      "note": "The laugh keeps her at the door with you.",
+      "question": "",
+      "body": "Leave one foot outside."
+    },
+    {
+      "n": 2,
+      "verdict": "not_yet",
+      "note": "This is how you are, not what you do to her.",
+      "question": "What do you want her to stop doing?",
+      "body": ""
+    },
+    {
+      "n": 99,
+      "verdict": "plays",
+      "note": "There is no such line.",
+      "question": "",
+      "body": ""
+    }
+  ],
+  "pattern": "You start by keeping it light. What makes you stop?",
+  "opposite": {
+    "n": 1,
+    "how": "Run it once the other way and watch her hands."
+  }
+}

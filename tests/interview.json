@@ -1,0 +1,23 @@
+{
+  "question": {
+    "heard": "The red thread on the key.",
+    "aside": "",
+    "area": "place",
+    "quote": "The bag goes on his lap.",
+    "question": "What was the last thing you put in that bag before you closed it?",
+    "why": "The bag is in your arms for most of the scene, so its weight should mean something.",
+    "ways_in": {
+      "see": "You are in the room with the bag open in front of you. What does your eye go to first?",
+      "what_if": "What if the zip had broken, and one thing had to come out?",
+      "do": "Take a real bag and pack it slowly. Stop before the last thing goes in."
+    }
+  },
+  "story": {
+    "story": "The key is brass. My mother tied a red thread on it.\n\nI packed it last.",
+    "carry": [
+      {"words": "a red thread", "at": 39, "moment": "Uske kamre ki chaabi bhi isi mein hai?", "use": "See the knot before you say yes."},
+      {"words": "something you never said", "at": 39, "moment": "Uske kamre ki chaabi bhi isi mein hai?", "use": "This one must be left out."}
+    ],
+    "still_open": ["Who will open the door when you get home?"]
+  }
+}

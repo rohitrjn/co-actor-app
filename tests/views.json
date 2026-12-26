@@ -1,0 +1,70 @@
+{
+ "readings": {
+  "readings": [
+   {
+    "name": "She doesn't want them to go",
+    "idea": "One way to look at it: the rent is an excuse. Sudha keeps the talk on tea so that the goodbye can't start.",
+    "proof": [
+     {
+      "at": 4,
+      "quote": "Andar aa.",
+      "how_it_reads": "An order that is really a request."
+     },
+     {
+      "at": 33,
+      "quote": "Kiska ghar?",
+      "how_it_reads": "The nearest Sudha comes to saying stay."
+     }
+    ],
+    "play_it": "Every cup and spoon delays the envelope.",
+    "costs": "It can turn sweet too early."
+   },
+   {
+    "name": "Sudha already knows",
+    "idea": "Another way to look at it: Sudha saw the bag and knew. Now it is a test of whether Vikram will say it.",
+    "proof": [
+     {
+      "at": 7,
+      "quote": "main bas do minute",
+      "how_it_reads": "The first lie, and Sudha lets it pass."
+     }
+    ],
+    "play_it": "Leave room after each question.",
+    "costs": "You lose the surprise of the train."
+   }
+  ],
+  "try_it": "Play the first six lines twice, once for each reading, and change nothing but what you want."
+ },
+ "teacher": {
+  "first_look": "The two cups. They were there before Vikram came in.",
+  "ideas": [
+   {
+    "name": "The reality of doing",
+    "means": "You really do the task.",
+    "here": "Really hold the bag."
+   },
+   {
+    "name": "Pinch and ouch",
+    "means": "You answer what you get.",
+    "here": "Wait for the whistle to reach you."
+   }
+  ],
+  "moment": {
+   "at": 33,
+   "quote": "Kiska ghar?",
+   "work": "Do not plan the answer."
+  },
+  "exercises": [
+   {
+    "what": "Repeat",
+    "how": "Sit with a partner and say what you see."
+   },
+   {
+    "what": "Count",
+    "how": "Count real notes into an envelope while someone talks."
+   }
+  ],
+  "argues": "This work would not settle the beats at a table.",
+  "careful": "Being busy is not the same as doing."
+ }
+}

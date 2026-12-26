@@ -1,0 +1,70 @@
+{
+ "spoken": {
+  "language": "hi",
+  "voices": [
+   {
+    "name": "SUDHA",
+    "sounds": "woman"
+   },
+   {
+    "name": "VIKRAM",
+    "sounds": "man"
+   }
+  ],
+  "lines": [
+   {
+    "at": 4,
+    "say": "अंदर आ। दरवाज़े पे खड़े रहने का किराया अलग है।"
+   },
+   {
+    "at": 7,
+    "say": "आंटी, मैं बस दो मिनट।"
+   }
+  ]
+ },
+ "listed": {
+  "language": "hi",
+  "voices": [
+   {
+    "name": "SUDHA",
+    "sounds": "woman"
+   },
+   {
+    "name": "VIKRAM",
+    "sounds": "man"
+   }
+  ],
+  "lines": [
+   {
+    "kind": "heading",
+    "speaker": "",
+    "text": "INT. KITCHEN - EVENING",
+    "say": ""
+   },
+   {
+    "kind": "action",
+    "speaker": "",
+    "text": "Rain outside.",
+    "say": ""
+   },
+   {
+    "kind": "speech",
+    "speaker": "Sudha (O.S.)",
+    "text": "Andar aa.",
+    "say": "अंदर आ।"
+   },
+   {
+    "kind": "aside",
+    "speaker": "",
+    "text": "(laughs)",
+    "say": ""
+   },
+   {
+    "kind": "speech",
+    "speaker": "VIKRAM",
+    "text": "Do minute.",
+    "say": "दो मिनट।"
+   }
+  ]
+ }
+}
